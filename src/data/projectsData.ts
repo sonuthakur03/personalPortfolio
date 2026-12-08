@@ -177,7 +177,6 @@ export const projectsData: readonly ProjectCaseStudy[] = [
     summary:
       '1st Place Winner in the FinTech Track at the 72-Hour IdeaX Hackathon. Real-time algorithmic financial telemetry and expense orchestration platform featuring atomic double-entry bookkeeping, rule-based category clustering, and runway burn-rate projections.',
     githubUrl: 'https://github.com/sonuthakur03/fintrace',
-    liveUrl: 'https://fintrace-delta.vercel.app',
     architectureDiagram: {
       id: 'arch-fintrace',
       title: 'FinTrace — Algorithmic FinTech & Real-Time Ledger Architecture',
@@ -458,6 +457,7 @@ export const projectsData: readonly ProjectCaseStudy[] = [
     summary:
       'Civic tech complaint and hygiene platform built at Embark Hackathon. Enables citizens to pin issues with GPS coordinates and photos, triggers automated priority escalation upon cluster verification, and coordinates real-time municipal contractor bidding over WebSockets.',
     githubUrl: 'https://github.com/sonuthakur03/PublicCare',
+    liveUrl: 'https://public-care-alpha.vercel.app/',
     architectureDiagram: {
       id: 'arch-publiccare',
       title: 'PublicCare — Civic Issue Escalation & Real-Time Tendering Architecture',
